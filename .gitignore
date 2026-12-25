@@ -1,0 +1,5 @@
+.env
+chatbot_conversions.db
+faiss_db/
+__pycache__/
+*.pdf
