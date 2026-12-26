@@ -13,3 +13,4 @@ tavily-python
 requests
 faiss-cpu
 pypdf
+langgraph-checkpoint-sqlite
